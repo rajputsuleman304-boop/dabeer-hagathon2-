@@ -1,0 +1,641 @@
+/* Custom CSS */
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #403d3d;
+      color: #212529;
+    }
+
+    .navbar {
+      padding: 1rem 2rem;
+    }
+
+    /* Top navbar logo */
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: #2e2f33 !important;
+    }
+
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: #42a0ff;
+      margin-left: 1rem;
+    }
+
+    .signup-btn {
+      background: #090909;
+      color: rgb(239, 234, 234) !important;
+      border-radius: 0.375rem;
+      padding: 0.5rem 1.25rem;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+      border: none;
+    }
+
+    .signup-btn:hover {
+      background: #101010;
+      color: rgb(247, 246, 246) !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 4rem 1rem 6rem;
+      background: #f7f9ff;
+      position: relative;
+      overflow: visible;
+    }
+
+    .hero-text h1 {
+      font-weight: 800;
+      font-size: 2.9rem;
+      line-height: 1.1;
+    }
+
+    .hero-text b, .hero-text strong {
+      color: #0d28a6;
+    }
+
+    .hero-text p {
+      margin-top: 1rem;
+      color: #666666;
+      font-size: 1rem;
+      max-width: 480px;
+    }
+
+    .btn-primary-custom {
+      background-color: #161617;
+      border: none;
+      border-radius: 10rem;
+      padding: 0.75rem 1.75rem;
+      box-shadow: 0 8px 15px rgba(232, 233, 236, 0.15);
+      font-weight: 700;
+      margin-top: 2rem;
+    }
+
+    .btn-primary-custom:hover {
+      background-color: #0f0f0f;
+    }
+
+    /* Form in hero */
+    .rental-form {
+      margin-top: 3rem;
+      max-width: 700px;
+      background: rgb(14, 4, 4);
+      padding: 1.5rem 1.5rem 1rem;
+      border-radius: 1.5rem;
+      box-shadow: 0 6px 20px rgb(13 40 166 / 0.15);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .rental-form input,
+    .rental-form select {
+      flex-grow: 1;
+      padding: 0.8rem 1rem;
+      font-size: 0.9rem;
+      border-radius: 0.6rem;
+      border: 1px solid #e0e0e0;
+      transition: border-color 0.3s;
+    }
+
+    .rental-form input:focus,
+    .rental-form select:focus {
+      border-color: #0d28a6;
+      outline: none;
+      box-shadow: 0 0 5px rgba(13,40,166,0.4);
+    }
+
+    .rental-form button {
+      background-color: #0d28a6;
+      border: none;
+      color: white;
+      font-weight: 600;
+      padding: 0.8rem 1.75rem;
+      border-radius: 0.6rem;
+      white-space: nowrap;
+      transition: background-color 0.3s;
+    }
+
+    .rental-form button:hover {
+      background-color: #081c6e;
+    }
+
+    /* Hero Image */
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 1rem;
+      box-shadow: 0 6px 20px rgb(13 40 166 / 0.15);
+    }
+
+    /* Features under hero */
+    .features-section {
+      padding: 5rem 1rem 3rem;
+      text-align: center;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .feature-item {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .feature-item svg {
+      width: 64px;
+      height: 64px;
+      color: #0d28a6;
+      margin-bottom: 1rem;
+    }
+
+    .feature-item p {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #212529;
+    }
+
+    /* Brand logos */
+    .brands-container {
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 2rem;
+      margin-bottom: 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem 3rem;
+    }
+
+    .brands-container img {
+      max-height: 30px;
+      object-fit: contain;
+      filter: grayscale(80%);
+      opacity: 0.7;
+      transition: opacity 0.3s;
+    }
+
+    .brands-container img:hover {
+      opacity: 1;
+      filter: none;
+    }
+
+    /* Deal Section */
+    .deal-section {
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0 1rem 4rem;
+      position: relative;
+    }
+
+    .deal-content {
+      display: flex;
+      gap: 3rem;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .deal-content .img-container {
+      flex: 1 1 320px;
+      text-align: center;
+    }
+
+    .deal-content .img-container img {
+      max-width: 100%;
+      border-radius: 1rem;
+      box-shadow: 0 6px 20px rgb(13 40 166 / 0.15);
+    }
+
+    .deal-text {
+      flex: 1 1 400px;
+      padding-top: 2rem;
+    }
+
+    .deal-text h2 {
+      font-weight: 800;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .deal-text ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .deal-text ul li {
+      margin: 1rem 0;
+      font-weight: 600;
+      font-size: 1rem;
+      position: relative;
+      padding-left: 2.5rem;
+      color: #212529;
+    }
+
+    .deal-text ul li::before {
+      content: "\f058"; /* FontAwesome check */
+      font-family: 'Bootstrap Icons';
+      font-weight: 900;
+      font-size: 1.3rem;
+      color: #0d28a6;
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .btn-outline-primary-custom {
+      border-color: #0d28a6;
+      color: #0d28a6;
+      font-weight: 600;
+      border-radius: 10rem;
+      padding: 0.8rem 1.75rem;
+      margin-top: 1.8rem;
+      display: inline-block;
+      transition: all 0.3s ease-in-out;
+      text-decoration: none;
+    }
+
+    .btn-outline-primary-custom:hover {
+      background-color: #0d28a6;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Cars cards */
+    .cars-section {
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 3rem 1rem 6rem;
+    }
+
+    .car-card {
+      border: 1px solid #e9e9e9;
+      border-radius: 1.5rem;
+      padding: 1rem;
+      box-shadow: 0 4px 20px rgb(13 40 166 / 0.05);
+      background: white;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: box-shadow 0.3s;
+    }
+
+    .car-card:hover {
+      box-shadow: 0 10px 30px rgb(13 40 166 / 0.2);
+    }
+
+    .car-card img {
+      width: 100%;
+      border-radius: 1.2rem;
+      object-fit: contain;
+      margin-bottom: 1rem;
+      max-height: 140px;
+    }
+
+    .car-card .car-title {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .car-card .car-price {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
+      color: #0d28a6;
+    }
+
+    .car-card .car-info {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    .btn-buy {
+      background-color: #0d28a6;
+      color: rgb(39, 36, 36);
+      border: none;
+      padding: 0.6rem 1.25rem;
+      font-weight: 600;
+      border-radius: 10rem;
+      transition: background-color 0.3s;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .btn-buy:hover {
+      background-color: #081c6e;
+      color: white;
+    }
+
+    /* Reviews section */
+    .reviews-section {
+      background: #f7f9ff;
+      padding: 4rem 1rem 5rem;
+      text-align: center;
+    }
+
+    .reviews-section h2 {
+      font-weight: 900;
+      font-size: 2rem;
+      margin-bottom: 3rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      color: #0d28a6;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 1rem;
+      padding: 1.8rem 2.5rem 2rem;
+      max-width: 350px;
+      box-shadow: 0 8px 24px rgb(13 40 166 / 0.1);
+      margin: 0 auto;
+      text-align: left;
+      position: relative;
+      margin-bottom: 2rem;
+    }
+
+    .review-card .quote-icon {
+      font-size: 2rem;
+      color: #0d28a6;
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      opacity: 0.15;
+    }
+
+    .review-rating {
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      color: #0d28a6;
+      font-size: 1.1rem;
+      margin-bottom: 0.8rem;
+      gap: 0.3rem;
+    }
+
+    .review-text {
+      font-size: 0.96rem;
+      line-height: 1.4;
+      color: #555;
+      margin-bottom: 1.2rem;
+    }
+
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .reviewer-photo {
+      width: 50px;
+      height: 50px;
+      border-radius: 100%;
+      object-fit: cover;
+      border: 2px solid #0d28a6;
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #212529;
+    }
+
+    /* Download App section */
+    .download-section {
+      padding: 4rem 1rem 8rem;
+      text-align: center;
+      background: #626161;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .download-section h2 {
+      font-weight: 800;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #0d28a6;
+    }
+
+    .download-section p {
+      font-size: 1rem;
+      margin-bottom: 3rem;
+      color: #555;
+    }
+
+    .download-buttons img {
+      max-height: 60px;
+      margin: 0 0.8rem;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .download-buttons img:hover {
+      transform: scale(1.05);
+    }
+
+    .phone-img {
+      margin-top: 3rem;
+      max-width: 300px;
+      border-radius: 1rem;
+      box-shadow: 0 6px 20px rgb(13 40 166 / 0.15);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0d28a6;
+      color: #c9d6f3;
+      padding: 3rem 2rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #a7b8d6;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+
+    footer .footer-container {
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: space-between;
+    }
+
+    footer .footer-col {
+      flex: 1 1 180px;
+      min-width: 150px;
+    }
+
+    footer .footer-col h5 {
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    footer .social-icons {
+      margin-top: 1rem;
+    }
+
+    footer .social-icons a {
+      display: inline-block;
+      margin-right: 0.7rem;
+      font-size: 1.25rem;
+      color: #a7b8d6;
+      transition: color 0.3s;
+    }
+
+    footer .social-icons a:hover {
+      color: white;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 991px) {
+      .deal-content {
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .deal-text {
+        padding-top: 0;
+      }
+    }
+
+
+    
+
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background:#ffffff;
+    }
+
+    .section{
+        width:100%;
+        min-height:100vh;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:80px 120px;
+        box-sizing:border-box;
+    }
+
+    /* LEFT SIDE */
+    .left{
+        max-width:45%;
+    }
+
+    .tag{
+        display:inline-block;
+        padding:8px 20px;
+        background:#e7e3ff;
+        color:#5e55ff;
+        font-weight:bold;
+        border-radius:20px;
+        font-size:14px;
+        margin-bottom:20px;
+    }
+
+    .heading{
+        font-size:50px;
+        font-weight:800;
+        line-height:1.2;
+    }
+
+    .heading span{
+        color:#5e55ff;
+    }
+
+    .subtext{
+        margin:18px 0 40px;
+        color:#666;
+        font-size:18px;
+    }
+
+    .store-buttons img{
+        width:180px;
+        margin-right:20px;
+        cursor:pointer;
+    }
+
+    /* RIGHT SIDE PHONE MOCKUP */
+    .phone{
+        width:370px;
+        height:740px;
+        border:12px solid black;
+        border-radius:45px;
+        position:relative;
+        overflow:hidden;
+        background:white;
+        box-shadow:0 0 25px rgba(0,0,0,0.2);
+    }
+
+    .car-screen{
+        width:100%;
+        height:100%;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#f9f9f9;
+        position:relative;
+    }
+
+    .car-screen img{
+        width:85%;
+        object-fit:contain;
+    }
+
+    /* Top notch just for look */
+    .notch{
+        width:180px;
+        height:35px;
+        background:black;
+        border-radius:40px;
+        position:absolute;
+        top:18px;
+        left:50%;
+        transform:translateX(-50%);
+    }
+.car-screen{
+  size: 120%;
+}
+
+
+ .btn-pimary-custom {
+  background-color: #000;   /* black background */
+  color: #fff;              /* white text */
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-pimary-custom:hover {
+  background-color: #222;   /* dark black hover */
+  color: #fff;
+}
